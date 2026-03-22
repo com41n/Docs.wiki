@@ -7,5 +7,5 @@
 
 **Configs**
 - [[Configs]]
-  - [[Step CA]]
+  - [[Step-CA configs]]
 - [[FAQ]]
