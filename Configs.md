@@ -1,6 +1,8 @@
 # Step-CA configs
-/etc/step-ca/config/ca.json:
-```
+## ca.json
+Located at `$(step path)/config/ca.json`. This is the main server config loaded at startup.
+## Config
+```json
 {
         "root": "/etc/step-ca/certs/root_ca.crt",
         "federatedRoots": null,
@@ -70,3 +72,13 @@
         "commonName": "Step Online CA"
 }
 ```
+
+## Key Fields
+| Filed | Description |
+|-------|-------------|
+| `root` | Path to root CA Cert |
+| `crt` | Intermediate cert served to clients |
+| `key` | Encrypted private key for intermediate |
+| `address` | Listen address (`:443` = all interfaces) |
+| `dnsNames` | SANs the CA responds to |
+| `db.type` | Storage backend (`badgerV2` recommended) |
