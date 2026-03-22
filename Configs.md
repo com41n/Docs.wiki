@@ -1,7 +1,6 @@
 # Step-CA configs
 ## ca.json
 Located at `$(step path)/config/ca.json`. This is the main server config loaded at startup.
-## Config
 ```json
 {
         "root": "/etc/step-ca/certs/root_ca.crt",
@@ -82,3 +81,14 @@ Located at `$(step path)/config/ca.json`. This is the main server config loaded 
 | `address` | Listen address (`:443` = all interfaces) |
 | `dnsNames` | SANs the CA responds to |
 | `db.type` | Storage backend (`badgerV2` recommended) |
+
+## defaults.json
+Located at `$(step path)/config/default.json`
+```json
+{
+        "ca-url": "https://ca.dorseynet.page",
+        "ca-config": "/etc/step-ca/config/ca.json",
+        "fingerprint": "2b679b533f8bafdd7a5d0284c43b96dcb523b999c7e505b43395ee4ee1eed09e",
+        "root": "/etc/step-ca/certs/root_ca.crt"
+}
+```
