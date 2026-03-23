@@ -7,5 +7,5 @@
 
 **Configs**
 - [[Configs]]
-  - [[Step-CA configs|step-ca-configs]]
+  - [[Step-CA configs|(https://github.com/com41n/Docs/wiki/Configs#step-ca-configs)]]
 - [[FAQ]]
